@@ -15,11 +15,11 @@
 remote_theme: raviriley/agency-jekyll-theme
 
 url    : "https://deeleewill22.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-baseurl: "/cyber-portfolio" # the subpath of your site, e.g. /blog
+baseurl: "Denise-Williams" # the subpath of your site, e.g. /blog
 
 title      : Denise Williams
 email      : Denise.L.Williams22@gmail.com #this is also the email contact forms will go to
-description: "Portfolio of cybersecurity work samples for a junior-level cyber security professional."
+description: "Portfolio of cybersecurity and technical writing work samples for a junior-level cyber security professional."
 author     : Denise Williams
 # logo:     #optional, defaults to site title
   # path: assets\img\clients\creative-market.jpg
@@ -31,7 +31,7 @@ analytics:
   google: #Google Analytics tracking code here
 
 collections:
-  portfolio:
+  portfolio: 
 
 markdown: kramdown
 
