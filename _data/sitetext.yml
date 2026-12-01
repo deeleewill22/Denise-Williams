@@ -14,7 +14,7 @@ en: &DEFAULT_EN
     title: Hello!
     text: It's Nice To Meet You
     button: Tell Me More
-    buttonlink: "#About"
+    buttonlink: "About Me"
 
   about:
     title: "About Me"
@@ -44,56 +44,56 @@ en: &DEFAULT_EN
       - title: "Eastern University"
         year: "2009"
         desc: "Received a Bachelor of Arts degree in Mathematics"
-        image: assets/img/timeline/1.jpg
+        image: assets/img/dallas-penner-eeGPD_ESYMA-unsplash.jpg
         alt:
       - title: "Keller Graduate School of Management"
         year: "2011"
         desc: "Received a Master's of Business degree with a concentration in Information Security"
-        image: assets/img/timeline/2.jpg
+        image: assets/img/dallas-penner-eeGPD_ESYMA-unsplash.jpg
         alt:
       - title: "ActiveStrategy"
         year: "2011-2012"
         desc: "Customer Support Specialist"
-        image: assets/img/timeline/3.jpg
+        image: assets/img/michael-soledad-9juYjd6iQLU-unsplash.jpg
         alt: image alt text
       - title: "Advisory Board"
         year: "2012-2018"
         desc: "Senior Support Analyst"
-        image: assets/img/timeline/4.jpg
+        image: assets/img/ian-dooley-DJ7bWa-Gwks-unsplash.jpg
         alt:
       - title: "Optum"
         year: "2018-2021"
         desc: "Senior Analyst & Documentation Lead"
-        image: assets/img/timeline/4.jpg
+        image: assets/img/michael-soledad-9juYjd6iQLU-unsplash.jpg
         alt:
       - title: "Zilliant"
         year: "2021-2024"
         desc: "Production Support Engineer & Documentation Manager"
-        image: assets/img/timeline/4.jpg
+        image: assets/img/ian-dooley-DJ7bWa-Gwks-unsplash.jpg
         alt:
       - title: "Lean Six Sigma Black Belt"
         year: "2023"
         desc: "Received Black Belt certification from the Management Strategy Institute."
-        image: assets/img/timeline/4.jpg
+        image: assets/img/kimberly-farmer-lUaaKCUANVI-unsplash.jpg
         alt:
       - title: "CompTIA A+"
         year: "2025"
         desc: "Received A+ certification from CompTIA."
-        image: assets/img/timeline/4.jpg
+        image: assets/img/kimberly-farmer-lUaaKCUANVI-unsplash.jpg
         alt:   
       - title: "Technical Application Consultant"
         year: "2025-Present"
         desc: "Contractor who works within various industries offering and providing technical services ranging from technical support to data analysis."
-        image: assets/img/timeline/4.jpg
+        image: assets/img/michael-soledad-9juYjd6iQLU-unsplash.jpg
         alt:
       - title: "Google Cybersecurity"
         year: "2026"
         desc: "Received cybersecurity certification from Google and Coursera."
-        image: assets/img/timeline/4.jpg
+        image: assets/img/kimberly-farmer-lUaaKCUANVI-unsplash.jpg
         alt:
         # you can enforce the alignment
         align: right
-    end: "Be Part <br> of Our <br> Story!"
+    end: "Onto the <br> next!"
 
   contact:
     title: "Contact Me"
