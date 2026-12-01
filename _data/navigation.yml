@@ -11,20 +11,17 @@
 # -----------------
 en: &DEFAULT_EN
   nav:
-    - title: "Services"
-      section: services
-    - title: "Portfolio"
-      section: portfolio
     - title: "About"
       section: about
-    - title: "Timeline"
-      section: timeline
-    - title: "Team"
-      section: team
+    - title: "Cyber Projects"
+      section: c_portfolio
+    - title: "Technical Writing Projects"
+      section: t_portfolio
+    - title: "Education and Professional Experience"
+      section: Experience
     - title: "Contact"
       section: contact
-    - title: "Theme Source"
-      url: https://github.com/raviriley/agency-jekyll-theme/
+  
 en-US:
   <<: *DEFAULT_EN
 en-CA:
@@ -38,20 +35,17 @@ en-AU:
 # -------
 es: &DEFAULT_ES
   nav:
-    - title: "Servicios"
-      section: servicios
-    - title: "Portafolio"
-      section: portafolio
-    - title: "Sobre Nosotros"
-      section: nosotros
-    - title: "Cronología"
-      section: cronologia
-    - title: "Equipo"
-      section: equipo
-    - title: "Contáctenos"
+    - title: "Acerca de mí"
+      section: acerca de mí
+    - title: "Proyectos cibernéticos"
+      section: c_portafolio
+    - title: "Proyectos de redacción técnica"
+      section: t_portafolio
+    - title: "Formación y experiencia profesional"
+      section: experiencia
+    - title: "Contacto"
       section: contacto
-    - title: "Fuente de la plantilla"
-      url: https://github.com/raviriley/agency-jekyll-theme/
+    
 es-ES:
   <<: *DEFAULT_ES
 es-CO:
