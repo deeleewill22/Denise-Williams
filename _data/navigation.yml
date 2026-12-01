@@ -30,23 +30,3 @@ en-GB:
   <<: *DEFAULT_EN
 en-AU:
   <<: *DEFAULT_EN
-
-# Spanish
-# -------
-es: &DEFAULT_ES
-  nav:
-    - title: "Acerca de mí"
-      section: acerca de mí
-    - title: "Proyectos cibernéticos"
-      section: c_portafolio
-    - title: "Proyectos de redacción técnica"
-      section: t_portafolio
-    - title: "Formación y experiencia profesional"
-      section: experiencia
-    - title: "Contacto"
-      section: contacto
-    
-es-ES:
-  <<: *DEFAULT_ES
-es-CO:
-  <<: *DEFAULT_ES
