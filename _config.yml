@@ -31,7 +31,10 @@ analytics:
   google: #Google Analytics tracking code here
 
 collections:
-  portfolio: 
+  c_portfolio: 
+
+collections:
+  t_portfolio: 
 
 markdown: kramdown
 
