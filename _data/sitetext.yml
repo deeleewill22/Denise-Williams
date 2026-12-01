@@ -37,7 +37,7 @@ en: &DEFAULT_EN
   experience:
     title: "Education and Professional Experience"
     text: "Lorem ipsum timeline"
-    section: timeline
+    section: experience
     # left is the default
     #start_align: "left"
     experience:
