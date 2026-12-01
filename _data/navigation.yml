@@ -11,7 +11,7 @@
 # -----------------
 en: &DEFAULT_EN
   nav:
-    - title: "About"
+    - title: "About Me"
       section: about
     - title: "Cyber Projects"
       section: c_portfolio
