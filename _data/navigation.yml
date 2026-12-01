@@ -18,7 +18,7 @@ en: &DEFAULT_EN
     - title: "Technical Writing Projects"
       section: t_portfolio
     - title: "Education and Professional Experience"
-      section: Experience
+      section: experience
     - title: "Contact"
       section: contact
   
