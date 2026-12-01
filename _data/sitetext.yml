@@ -22,13 +22,13 @@ en: &DEFAULT_EN
     body: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde. **Markdown** supported."
     section: about
 
-  cyber portfolio:
+  cyber-portfolio:
     title: "Cybersecurity Portfolio"
     text: "Lorem ipsum dolor sit amet consectetur."
     section: c_portfolio
     closebutton: "Close Project"
 
-  technical writing portfolio:
+  technical-writing-portfolio:
     title: "Technical Writing Portfolio"
     text: "Lorem ipsum dolor sit amet consectetur."
     section: t_portfolio
