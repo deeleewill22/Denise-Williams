@@ -27,5 +27,3 @@ verified users.
 2. Added integration between the UM app and Tableau for better reporting.
 3. Added the ability to sort columns and save the column order (users can achieve this by selecting
 the “preserve my settings” checkbox in the top right hand corner on their report).
-
-[Back to Portfolio](../README.md)
