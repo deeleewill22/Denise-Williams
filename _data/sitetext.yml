@@ -23,20 +23,20 @@ en: &DEFAULT_EN
     section: about
 
   cyber-portfolio:
-    title: "Cybersecurity Portfolio"
-    text: "Lorem ipsum dolor sit amet consectetur."
+    title: "Cybersecurity"
+    #text: "List of projects that I worked on to pivot into cybersecurity."
     section: c_portfolio
     closebutton: "Close Project"
 
   technical-writing-portfolio:
-    title: "Technical Writing Portfolio"
-    text: "Lorem ipsum dolor sit amet consectetur."
+    title: "Technical Writing"
+    #text: "List of sample work."
     section: t_portfolio
     closebutton: "Close Project"
 
   experience:
       title: "Education and Professional Experience"
-      text: "Lorem ipsum timeline"
+      #text: "Lorem ipsum timeline"
       section: experience
       start_align: "left"
       experience:
@@ -82,20 +82,20 @@ en: &DEFAULT_EN
           alt: ""
         - title: "Technical Application Consultant"
           year: "2025-Present"
-          desc: "Contractor who works within various industries offering and providing technical services ranging from technical support to data analysis."
+          desc: "Contractor who works within various industries offering and providing technical services including, but not limited to, technical support, process improvement & data analysis."
           image: assets/img/michael-soledad-9juYjd6iQLU-unsplash.jpg
           alt: ""
         - title: "Google Cybersecurity"
           year: "2026"
-          desc: "Received cybersecurity certification from Google and Coursera."
+          desc: "Received cybersecurity certification via Coursera & Google."
           image: assets/img/kimberly-farmer-lUaaKCUANVI-unsplash.jpg
           alt: ""
           align: right
-      end: "Onto the <br> next!"
+      end: ""
 
   contact:
     title: "Contact Me"
-    text: "Email, call or message me!"
+    text: "Let's connect!"
     section: contact
     name: "Name*"
     name-validation: "Please enter your name."
