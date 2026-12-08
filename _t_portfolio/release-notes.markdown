@@ -7,7 +7,7 @@ User Management App version 3.2
 introduces a self-service upgrade option, meaning the Gamma team will not be handling upgrades across
 client sites.
 
-### Install Instructions: Please follow the [link](https://UM-Upgrade.abc.com) to perform the installation of the latest version of the UM application.
+### Install Instructions: Please follow the link to perform the installation of the latest version of the UM application.
 
 
 ## Improvements:
