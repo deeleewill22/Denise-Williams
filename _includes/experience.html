@@ -1,0 +1,62 @@
+{% assign exp = site.data.sitetext[site.locale].experience %}
+{% if exp %}
+<section class="page-section" id="{{ exp.section | default: 'experience' }}">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-heading text-uppercase">{{ exp.title | default: "Experience" }}</h2>
+        {% if exp.text %}
+          <h3 class="section-subheading text-muted">{{ exp.text }}</h3>
+        {% endif %}
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-lg-12">
+        <ul class="timeline">
+          {% for item in exp.experience %}
+            {% assign is_even = forloop.index0 | modulo: 2 %}
+            {% assign invert = false %}
+            {% if exp.start_align == "right" %}
+              {% if is_even == 0 %}{% assign invert = true %}{% endif %}
+            {% else %}
+              {% if is_even == 1 %}{% assign invert = true %}{% endif %}
+            {% endif %}
+            {% if item.align == "right" %}
+              {% assign invert = true %}
+            {% elsif item.align == "left" %}
+              {% assign invert = false %}
+            {% endif %}
+
+            <li{% if invert %} class="timeline-inverted"{% endif %}>
+              <div class="timeline-image">
+                {% if item.image %}
+                  <img class="rounded-circle img-fluid" src="{{ item.image | relative_url }}" alt="{{ item.alt | default: item.title }}">
+                {% endif %}
+              </div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  {% if item.year %}<h4>{{ item.year }}</h4>{% endif %}
+                  <h4 class="subheading">{{ item.title }}</h4>
+                </div>
+                <div class="timeline-body">
+                  {% if item.desc %}
+                    <p class="text-muted">{{ item.desc | markdownify }}</p>
+                  {% endif %}
+                </div>
+              </div>
+            </li>
+          {% endfor %}
+
+          {% if exp.end %}
+            <li class="timeline-inverted">
+              <div class="timeline-image">
+                <h4>{{ exp.end }}</h4>
+              </div>
+            </li>
+          {% endif %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
