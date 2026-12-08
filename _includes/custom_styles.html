@@ -1,0 +1,27 @@
+<style>
+  /* Fill experience circles evenly without squashing rectangular photos */
+  .timeline > li .timeline-image {
+    background-color: #323D1F !important;
+    overflow: hidden;
+  }
+
+  .timeline > li .timeline-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* Keep the portfolio hover overlay and '+' icon centered over the thumbnail */
+  #c_portfolio .portfolio-item .portfolio-link,
+  #t_portfolio .portfolio-item .portfolio-link {
+    position: relative;
+    display: block;
+    margin: 0 auto;
+  }
+
+  #c_portfolio .portfolio-item .portfolio-link .portfolio-hover,
+  #t_portfolio .portfolio-item .portfolio-link .portfolio-hover {
+    background: rgba(50, 61, 31, 0.9) !important;
+  }
+</style>
