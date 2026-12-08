@@ -11,15 +11,15 @@
 # -----------------
 en: &DEFAULT_EN
   header:
-    title: Hello!
-    text: It's Nice To Meet You
+    title: Denise Williams
+    text: Hello & Welcome
     button: Tell Me More
     buttonlink: "about"
 
   about:
     title: "About Me"
     text: "My story"
-    body: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde. **Markdown** supported."
+    body: "From a young age, I knew I wanted to be in a position where I could help people. From teaching children math to supporting technical products that foster better patient experiences to improving processes for those struggling to keep themselves organized, I've done it all. I could rattle off my resume and bore you to death, but instead, I'll say one thing: if you're in the business of people (helping, protecting, fostering better connections), then you're in the right place. As you click around my site, you will see glimpses of who I am professionally, and if there is more that one would like to see, simply reach out. I look forward to connecting."
     section: about
 
   cyber-portfolio:
