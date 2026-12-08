@@ -13,5 +13,4 @@ Completed 17 TryHackMe rooms, gaining hands-on skills in Linux and Windows funda
 
 {:.list-inline}
 Project Coming Soon!
-# [TryHackMe Journal](https://docs.google.com/document/d/10Fs0-ca9KPGvxVVJyvmN8Q8WEQXCwl_2mccBYTxmZlE/edit?usp=sharing) 
 
